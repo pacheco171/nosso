@@ -32,6 +32,7 @@ window.DADOS = {
   // Cada momento aceita de 1 a 4 fotos + data, título e texto; o texto
   // aparece junto das fotos, nunca numa seção separada no fim do site.
   tituloMomentos: "Nossas fotos",
+  notaGaleria: "Cada momento com a história dele logo embaixo. Toque em qualquer foto para ver de pertinho.",
   momentos: [
     {
       data: "2026-08-16",
@@ -60,7 +61,7 @@ window.DADOS = {
     {
       data: "2026-10-29",
       titulo: "O buquê",
-      texto: "Eu daria flores toda semana se pudesse. Não é pelo buquê: é pelo seu sorriso quando você abre o papel — por esse sorriso eu comprava toda semana.",
+      texto: "Eu daria flores toda semana se pudesse. Não é pelo buquê: é pelo seu sorriso quando você abre o papel — por esse sorriso eu compraria todos os dias.",
       fotos: [7, 8, 9]
     },
     {
